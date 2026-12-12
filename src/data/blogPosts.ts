@@ -3,6 +3,28 @@ import { BLOG_POST_SLUGS, BLOG_POST_TRANSLATIONS } from './blogTranslations';
 
 export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
+    id: 'post-auto-1797118116925',
+    slug: 'arquitectura-datos-eventos-clinicas-escalabilidad',
+    title: "Arquitectura de Datos Basada en Eventos: Escalabilidad para Clínicas",
+    excerpt: "Optimiza la experiencia de paciente mediante arquitecturas orientadas a eventos (EDA). Escalabilidad, baja latencia y sincronización en tiempo real para clínicas.",
+    category: 'arquitectura-web',
+    categoryLabel: 'Arquitectura Web & Rendimiento',
+    tags: ["Arquitectura de Datos","Event-Driven Architecture","Latencia Cero","Performance Web","DX-Experience"],
+    author: {
+      name: 'Dexvoi Intelligence Team',
+      role: 'Especialistas en Blindaje & Rendimiento Digital',
+      badge: 'Verified Lead'
+    },
+    publishedAt: '2026-12-12T23:28:36.925Z',
+    readingTimeMinutes: 7,
+    featuredImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
+    metaDescription: "Descubre cómo la Arquitectura Orientada a Eventos (EDA) transforma la infraestructura de clínicas privadas. Escala sin latencia y mejora la experiencia digital.",
+    keywords: ["Arquitectura de Datos","Event-Driven Architecture","Latencia Cero","Performance Web","DX-Experience"],
+    targetServiceUrl: '/auditoria-seguridad',
+    targetServiceLabel: 'Solicitar Diagnóstico Especializado',
+    content: "## La Evolución hacia la Arquitectura Orientada a Eventos (EDA)\n\nEn el sector salud premium, la infraestructura digital no puede permitirse cuellos de botella. La arquitectura monolítica tradicional es un lastre para la escalabilidad. En Dexvoi, implementamos **Arquitectura Orientada a Eventos (EDA)** para orquestar flujos de pacientes y datos médicos con una latencia mínima.\n\n### Desacoplamiento como Estrategia de Ciberseguridad\nAl desacoplar los servicios mediante un bus de eventos (Message Broker), reducimos la superficie de ataque. Si un componente de reserva es comprometido, el resto del ecosistema (historia clínica, pasarela de pagos) permanece aislado y operativo.\n\n### Comparativa de Impacto: Monolito vs. EDA\n\n| Métrica | Arquitectura Monolítica | Arquitectura Basada en Eventos |\n| :--- | :--- | :--- |\n| Escalabilidad | Vertical (Limitada) | Horizontal (Elástica) |\n| Latencia | Alta (Bloqueante) | Ultra-baja (Asíncrona) |\n| Resiliencia | Punto único de fallo | Tolerante a fallos |\n| Mantenibilidad | Compleja (Spaghetti Code) | Modular (Microservicios) |\n\n## Implementación Técnica en Ecosistemas Clínicos\n\nPara lograr tiempos de respuesta sub-100ms, desplegamos infraestructuras donde cada acción del paciente (registro, cita, consulta) genera un evento procesado en el Edge. Esto permite:\n\n* **Sincronización en tiempo real:** Actualización instantánea de agendas sin recarga de página.\n* **Persistencia de estado:** Los datos fluyen de forma asíncrona, eliminando esperas del lado del cliente.\n* **Auditabilidad:** Cada evento queda registrado inmutablemente, facilitando el cumplimiento de normativas RGPD.\n\n## Checklist de Optimización de Infraestructura\n\n- [ ] Implementar un Message Broker (ej. NATS o Apache Kafka) para la gestión de eventos.\n- [ ] Desplegar funciones serverless para el procesamiento asíncrono de datos sensibles.\n- [ ] Configurar un sistema de observabilidad distribuida para monitorear el flujo de eventos.\n- [ ] Blindar los endpoints mediante mTLS (Mutual TLS) para comunicaciones seguras.\n- [ ] Asegurar la latencia mediante el despliegue en Edge Computing para nodos cercanos al paciente.\n\n## Hacia una Infraestructura de Élite\n\nLa arquitectura web de una clínica privada no es solo diseño; es la columna vertebral de la confianza del paciente. Una infraestructura lenta es una brecha de conversión. Si buscas optimizar tu plataforma para una escalabilidad y seguridad de nivel empresarial, nuestro equipo de consultores técnicos en Dexvoi está listo para auditar tu entorno.\n\n[Solicita una Auditoría Técnica Gratuita con el equipo de Dexvoi y lleva tu arquitectura al siguiente nivel.](#)"
+  },
+  {
     id: 'post-auto-1797037024913',
     slug: 'arquitectura-grafo-semantico-escalabilidad-seo-premium',
     title: "Arquitectura de Grafo Semántico: Escalabilidad y SEO para el Sector Premium",
