@@ -3,6 +3,28 @@ import { BLOG_POST_SLUGS, BLOG_POST_TRANSLATIONS } from './blogTranslations';
 
 export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
+    id: 'post-auto-1797203890503',
+    slug: 'arquitectura-entidades-geo-espaciales-dominio-local-autorida',
+    title: "Arquitectura de Entidades Geo-Espaciales: Dominio Local y Autoridad",
+    excerpt: "Eleva la visibilidad de tu negocio premium mediante la optimización de entidades geo-espaciales y una arquitectura web diseñada para la autoridad local.",
+    category: 'seo-local',
+    categoryLabel: 'SEO Local & Google Maps',
+    tags: ["SEO Local","Arquitectura Web","Geolocalización","Google Maps","Autoridad de Marca"],
+    author: {
+      name: 'Dexvoi Intelligence Team',
+      role: 'Especialistas en Blindaje & Rendimiento Digital',
+      badge: 'Verified Lead'
+    },
+    publishedAt: '2026-12-13T23:18:10.503Z',
+    readingTimeMinutes: 7,
+    featuredImage: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80',
+    metaDescription: "Domina el SEO local con nuestra arquitectura de entidades geo-espaciales. Estrategias técnicas para clínicas y sector premium. Maximiza tu visibilidad hoy.",
+    keywords: ["SEO Local","Arquitectura Web","Geolocalización","Google Maps","Autoridad de Marca"],
+    targetServiceUrl: '/auditoria-seguridad',
+    targetServiceLabel: 'Solicitar Diagnóstico Especializado',
+    content: "## Introducción: Más allá del NAP en SEO Local\n\nEn el ecosistema digital de 2026, el SEO local ha dejado de ser una cuestión de menciones NAP (Name, Address, Phone) para convertirse en un desafío de arquitectura de entidades. En Dexvoi, entendemos que las clínicas privadas y establecimientos gastronómicos premium requieren una infraestructura que no solo comunique ubicación, sino que establezca autoridad semántica en su radio de influencia.\n\n## La Ontología de las Entidades Geo-Espaciales\n\nGoogle ya no solo indexa sitios web; procesa entidades. Una entidad geo-espacial es un nodo en el Grafo de Conocimiento que vincula tu negocio con su contexto geográfico, servicios especializados y reputación. Para dominar el Local Pack, es imperativo configurar un esquema de datos que relacione tu marca con puntos de interés (POI) relevantes.\n\n### Implementación Técnica de Schema.org\n\nNo basta con el marcado `LocalBusiness`. Es necesario desplegar un grafo de entidades que conecte `MedicalBusiness` o `Restaurant` con `Place`, `GeoCoordinates` y, crucialmente, `sameAs` a perfiles de autoridad local y redes sociales verificadas.\n\n## Tabla Comparativa: SEO Local Tradicional vs. Arquitectura de Entidades\n\n| Característica | SEO Local Convencional | Arquitectura de Entidades Dexvoi |\n| :--- | :--- | :--- |\n| Enfoque | Volumen de menciones | Autoridad Semántica |\n| Datos Estructurados | Básico (NAP) | Grafo Conectado (JSON-LD) |\n| Perfil de Google | Optimización manual | Sincronización API e integración IA |\n| Escalabilidad | Limitada | Alta (Multi-sede) |\n\n## Checklist de Optimización Geo-Espacial\n\n- [ ] **Validación de Schema.org:** Implementación de JSON-LD jerárquico con `hasOfferCatalog`.\n- [ ] **Consistencia de Entidades:** Auditoría de coherencia en el Knowledge Graph de Google.\n- [ ] **Optimización de Media en el Local Pack:** Implementación de imágenes con metadatos EXIF geolocalizados.\n- [ ] **Arquitectura de Silos por Ubicación:** Estructura de URLs y contenido optimizado para términos de búsqueda hiper-locales.\n\n## El Factor de Crecimiento: Autoridad Local\n\nLa clave del éxito reside en la construcción de enlaces geográficos. No se trata solo de cantidad, sino de la relevancia del contexto. Una mención en una entidad de autoridad municipal o un portal de salud regional tiene más peso que cien directorios genéricos de baja calidad.\n\n## Conclusión y Próximos Pasos\n\nLa arquitectura de tu presencia digital determina tu capacidad de captación en el mercado premium. Si tu clínica o restaurante no está dominando el Local Pack, es momento de una reingeniería de tu ecosistema digital.\n\n### ¿Listo para escalar tu visibilidad local?\n\nEn **Dexvoi**, realizamos auditorías de arquitectura web y ciberseguridad para empresas de élite. Solicita hoy tu **auditoría gratuita de SEO local y arquitectura web** para identificar los puntos de fuga de autoridad y maximizar tu presencia en Google Maps."
+  },
+  {
     id: 'post-auto-1797118116925',
     slug: 'arquitectura-datos-eventos-clinicas-escalabilidad',
     title: "Arquitectura de Datos Basada en Eventos: Escalabilidad para Clínicas",
