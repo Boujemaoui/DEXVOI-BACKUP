@@ -3,6 +3,28 @@ import { BLOG_POST_SLUGS, BLOG_POST_TRANSLATIONS } from './blogTranslations';
 
 export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
+    id: 'post-auto-1797873701101',
+    slug: 'arquitectura-serverless-edge-computing-rendimiento-premium',
+    title: "Arquitectura Serverless y Edge Computing: Rendimiento para el Sector Premium",
+    excerpt: "Descubre cómo la computación en el borde y las arquitecturas serverless eliminan la latencia en plataformas de clínicas y alta gastronomía.",
+    category: 'arquitectura-web',
+    categoryLabel: 'Arquitectura Web & Rendimiento',
+    tags: ["Serverless","Edge Computing","Web Performance","Cloud Architecture"],
+    author: {
+      name: 'Dexvoi Intelligence Team',
+      role: 'Especialistas en Blindaje & Rendimiento Digital',
+      badge: 'Verified Lead'
+    },
+    publishedAt: '2026-12-21T17:21:41.101Z',
+    readingTimeMinutes: 7,
+    featuredImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
+    metaDescription: "Optimiza tu infraestructura digital con Serverless y Edge Computing. Reduce la latencia al mínimo y garantiza una experiencia premium para tus usuarios.",
+    keywords: ["Serverless","Edge Computing","Web Performance","Cloud Architecture"],
+    targetServiceUrl: '/auditoria-seguridad',
+    targetServiceLabel: 'Solicitar Diagnóstico Especializado',
+    content: "## La Evolución hacia la Infraestructura de Latencia Cero\n\nEn el sector premium, donde operan las clínicas de élite y la restauración gastronómica, la percepción de calidad está intrínsecamente ligada al rendimiento digital. Una arquitectura monolítica tradicional ya no es suficiente para soportar la demanda de inmediatez y seguridad que exige el mercado actual.\n\n### Descentralización de la Lógica de Negocio\n\nLa transición hacia arquitecturas *Serverless* permite a las empresas de alto nivel delegar la gestión de servidores, enfocándose exclusivamente en la ejecución de funciones críticas. Al integrar *Edge Computing*, acercamos la computación al usuario final, reduciendo el RTT (Round Trip Time) a niveles insignificantes.\n\n## Comparativa de Impacto Tecnológico\n\n| Métrica | Arquitectura Tradicional | Serverless & Edge |\n| :--- | :--- | :--- |\n| Latencia de respuesta | 200ms - 500ms | < 50ms |\n| Escalabilidad | Manual / Vertical | Automática / Infinita |\n| Coste operativo | Fijo (Alto) | Pago por uso (Eficiente) |\n| Mantenimiento | Requiere equipo IT | Gestionado por proveedor |\n\n## Pilares de la Implementación en Dexvoi\n\nPara garantizar una infraestructura de clase mundial, aplicamos los siguientes criterios de diseño técnico:\n\n* **Caché en el Borde:** Distribución de activos estáticos mediante redes CDN globales con invalidación en tiempo real.\n* **Funciones Lambda/Edge:** Procesamiento de lógica de negocio (reservas, validación de datos clínicos) en la ubicación física más cercana al cliente.\n* **Seguridad Perimetral:** Implementación de WAF (Web Application Firewall) directamente en el nodo de borde para mitigar ataques DDoS antes de que alcancen el origen.\n\n### Checklist de Optimización de Infraestructura\n\n- [ ] Auditoría de tiempos de TTFB (Time to First Byte).\n- [ ] Migración de endpoints críticos a funciones en el Edge.\n- [ ] Implementación de protocolos HTTP/3 para acelerar la carga de recursos.\n- [ ] Configuración de observabilidad avanzada para monitorear ejecuciones en tiempo real.\n\n## Conclusión\n\nLa adopción de estas arquitecturas no es una opción estética, sino una necesidad estratégica para las marcas que operan en segmentos de alto valor. En Dexvoi, transformamos la infraestructura digital de nuestros clientes en una ventaja competitiva de alto rendimiento.\n\n¿Tu plataforma actual sufre de latencia o cuellos de botella? Solicita hoy una **auditoría técnica gratuita** con nuestros expertos y descubre cómo podemos escalar tu arquitectura hacia la excelencia."
+  },
+  {
     id: 'post-auto-1797795663748',
     slug: 'protocolos-blindaje-zero-trust-salud-lujo',
     title: "Protocolos de Blindaje Zero Trust: Protección de Datos en Salud y Lujo",
