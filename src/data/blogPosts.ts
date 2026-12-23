@@ -3,6 +3,28 @@ import { BLOG_POST_SLUGS, BLOG_POST_TRANSLATIONS } from './blogTranslations';
 
 export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
+    id: 'post-auto-1798059463875',
+    slug: 'arquitectura-defensa-profundidad-blindaje-activos-digitales',
+    title: "Arquitectura de Defensa en Profundidad: Blindaje para Activos Digitales",
+    excerpt: "Descubre cómo implementar una arquitectura de defensa en profundidad para proteger infraestructuras críticas en sectores de alta exigencia como salud y lujo.",
+    category: 'ciberseguridad',
+    categoryLabel: 'Ciberseguridad & Compliance',
+    tags: ["Ciberseguridad","Defensa en Profundidad","Infraestructura Crítica","Compliance"],
+    author: {
+      name: 'Dexvoi Intelligence Team',
+      role: 'Especialistas en Blindaje & Rendimiento Digital',
+      badge: 'Verified Lead'
+    },
+    publishedAt: '2026-12-23T20:57:43.875Z',
+    readingTimeMinutes: 7,
+    featuredImage: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80',
+    metaDescription: "Implementa estrategias de defensa en profundidad para blindar datos sensibles. Análisis técnico avanzado sobre resiliencia en infraestructuras premium.",
+    keywords: ["Ciberseguridad","Defensa en Profundidad","Infraestructura Crítica","Compliance"],
+    targetServiceUrl: '/auditoria-seguridad',
+    targetServiceLabel: 'Solicitar Diagnóstico Especializado',
+    content: "## Introducción: El paradigma de la seguridad multinivel\n\nEn el ecosistema digital actual, donde las clínicas privadas y firmas de lujo gestionan datos de alta sensibilidad, el perímetro tradicional ha dejado de existir. Como consultores en Dexvoi, implementamos la **Arquitectura de Defensa en Profundidad (DiD)**, una estrategia que estratifica los controles de seguridad para mitigar fallos en capas individuales.\n\n## Capas de Seguridad: Del Kernel al Endpoint\n\nLa defensa en profundidad no es un producto, sino un diseño de arquitectura. Se basa en la premisa de que si un vector de ataque compromete una capa, las defensas subsiguientes deben ser capaces de detectar, aislar y neutralizar la amenaza.\n\n### 1. Seguridad en la Red y Microsegmentación\nEs imperativo implementar firewalls de nueva generación (NGFW) y políticas de microsegmentación. Esto asegura que un ataque lateral en un servidor de reservas no alcance la base de datos de pacientes.\n\n### 2. Identidad como Nuevo Perímetro\nEl uso de IAM (Identity and Access Management) con MFA robusto es innegociable. La gestión de privilegios mínimos (Principle of Least Privilege) es la primera línea de defensa contra el movimiento interno.\n\n## Análisis comparativo de impacto en vectores de amenaza\n\n| Vector de Ataque | Impacto sin Defensa en Profundidad | Impacto con Estrategia DiD |\n| :--- | :--- | :--- |\n| Inyección SQL | Compromiso total de datos | Bloqueo en WAF y aislamiento de DB |\n| Phishing de Credenciales | Acceso administrativo | Denegado por MFA y análisis de contexto |\n| Ransomware | Cifrado masivo | Contención en segmento aislado |\n\n## Checklist de Implementación para infraestructuras premium\n\n- [ ] **Auditoría de activos:** Inventario de todos los endpoints y servicios en la nube.\n- [ ] **Encriptación en reposo y en tránsito:** Uso de protocolos TLS 1.3 y AES-256.\n- [ ] **Monitoreo 24/7:** Despliegue de un SIEM para correlación de logs en tiempo real.\n- [ ] **Plan de Recuperación ante Desastres (DRP):** Backups inmutables fuera de línea.\n\n## Conclusión: Hacia una resiliencia proactiva\n\nLa seguridad no es estática; es un proceso continuo de endurecimiento. En Dexvoi, transformamos la ciberseguridad de un gasto operativo a una ventaja competitiva que genera confianza absoluta en sus clientes.\n\n¿Su infraestructura está realmente protegida contra las amenazas de 2026? **[Solicite hoy su auditoría técnica gratuita con los expertos de Dexvoi](https://dexvoi.com/auditoria-seguridad)** y garantice la continuidad y privacidad de su negocio."
+  },
+  {
     id: 'post-auto-1798039161694',
     slug: 'arquitectura-datos-geo-estructurales-dominio-local-elite',
     title: "Arquitectura de Datos Geo-Estructurales: Dominio Local de Élite",
