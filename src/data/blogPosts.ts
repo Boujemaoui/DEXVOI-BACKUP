@@ -3,6 +3,28 @@ import { BLOG_POST_SLUGS, BLOG_POST_TRANSLATIONS } from './blogTranslations';
 
 export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
+    id: 'post-auto-1798314462849',
+    slug: 'criptografia-post-cuantica-blindaje-activos-digitales-2026',
+    title: "Criptografía Post-Cuántica: Blindaje de Activos Digitales en 2026",
+    excerpt: "Descubre cómo la computación cuántica amenaza el cifrado actual y cómo blindar tu infraestructura premium con estándares post-cuánticos antes de la brecha.",
+    category: 'ciberseguridad',
+    categoryLabel: 'Ciberseguridad & Compliance',
+    tags: ["Ciberseguridad","Criptografía","Infraestructura","Cumplimiento"],
+    author: {
+      name: 'Dexvoi Intelligence Team',
+      role: 'Especialistas en Blindaje & Rendimiento Digital',
+      badge: 'Verified Lead'
+    },
+    publishedAt: '2026-12-26T19:47:42.849Z',
+    readingTimeMinutes: 7,
+    featuredImage: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80',
+    metaDescription: "Prepara tu infraestructura contra la amenaza cuántica. Estrategias de migración a criptografía post-cuántica (PQC) para proteger datos sensibles de salud y lujo.",
+    keywords: ["Ciberseguridad","Criptografía","Infraestructura","Cumplimiento"],
+    targetServiceUrl: '/auditoria-seguridad',
+    targetServiceLabel: 'Solicitar Diagnóstico Especializado',
+    content: "## La Amenaza Cuántica: Un Cambio de Paradigma en la Seguridad\n\nLa computación cuántica ha dejado de ser una teoría académica para convertirse en un riesgo inminente para la integridad de los datos en sectores críticos. Como Director Técnico en Dexvoi, observamos que los algoritmos RSA y ECC, pilares actuales de la seguridad web, son vulnerables ante el algoritmo de Shor. Proteger clínicas privadas y activos de lujo requiere una transición inmediata hacia la criptografía post-cuántica (PQC).\n\n## El Protocolo de Transición hacia la Resiliencia Cuántica\n\nLa transición no es un proceso de 'cambio y reemplazo', sino una estrategia de agilidad criptográfica. En Dexvoi, implementamos arquitecturas que permiten la actualización de algoritmos sin rediseñar la infraestructura completa.\n\n### 1. Inventario de Activos Criptográficos\nIdentificar dónde residen los datos sensibles y qué algoritmos los protegen es el primer paso. El cifrado en tránsito (TLS 1.3) y en reposo (AES-256) debe ser auditado bajo los nuevos estándares del NIST.\n\n### 2. Implementación de Algoritmos PQC\nAdoptamos algoritmos basados en redes (Lattice-based cryptography) como CRYSTALS-Kyber para el intercambio de claves y CRYSTALS-Dilithium para firmas digitales, ofreciendo una resistencia superior frente a ataques de fuerza bruta cuántica.\n\n## Tabla Comparativa: Impacto en Seguridad y Performance\n\n| Tecnología | Resistencia Cuántica | Latencia de Proceso | Nivel de Madurez |\n| :--- | :--- | :--- | :--- |\n| RSA-2048 | Nula | Baja | Alta |\n| ECC (ECDSA) | Nula | Media | Alta |\n| CRYSTALS-Kyber | Alta | Media | Media-Alta |\n| SPHINCS+ | Muy Alta | Alta | Media |\n\n## Checklist: Blindaje de Infraestructura Premium\n\n- [ ] Auditoría de algoritmos actuales en servidores y bases de datos.\n- [ ] Implementación de certificados con soporte para algoritmos híbridos.\n- [ ] Actualización de librerías de cifrado a versiones compatibles con PQC.\n- [ ] Revisión de políticas de almacenamiento de datos a largo plazo (almacenar ahora, descifrar después).\n- [ ] Capacitación del equipo técnico en gestión de claves cuánticas.\n\n## Conclusión: El Momento de Actuar\n\nLa seguridad en 2026 no se trata solo de parches, sino de arquitectura preventiva. No espere a que la computación cuántica sea una realidad comercial para proteger los datos médicos o financieros de sus clientes.\n\n¿Su infraestructura es resistente a la era post-cuántica? En **Dexvoi**, realizamos auditorías de seguridad avanzada para empresas que exigen excelencia. **[Solicite su auditoría técnica gratuita aquí](#)**."
+  },
+  {
     id: 'post-auto-1798295582659',
     slug: 'seguridad-y-rendimiento-seo-local-rc1v',
     title: "Dominancia en el Local 3-Pack de Google Maps y Fichas Verificadas para Empresas de Servicios Profesionales B2B [Informe 2026-RC1V]",
