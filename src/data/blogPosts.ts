@@ -3,6 +3,28 @@ import { BLOG_POST_SLUGS, BLOG_POST_TRANSLATIONS } from './blogTranslations';
 
 export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
+    id: 'post-auto-1798732310143',
+    slug: 'arquitectura-proximidad-seo-local-elite-autoridad-geo-espaci',
+    title: "Arquitectura de Proximidad: SEO Local de Élite y Autoridad Geo-Espacial",
+    excerpt: "Domina el ecosistema local mediante arquitectura de datos estructurados, semántica geo-espacial y optimización de señales E-E-A-T para negocios premium.",
+    category: 'seo-local',
+    categoryLabel: 'SEO Local & Google Maps',
+    tags: ["SEO Local","Google Business Profile","Arquitectura Web","Geo-Relevancia"],
+    author: {
+      name: 'Dexvoi Intelligence Team',
+      role: 'Especialistas en Blindaje & Rendimiento Digital',
+      badge: 'Verified Lead'
+    },
+    publishedAt: '2026-12-31T15:51:50.143Z',
+    readingTimeMinutes: 7,
+    featuredImage: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80',
+    metaDescription: "Maximiza tu visibilidad en el Local Pack con estrategias de arquitectura de proximidad y autoridad geo-espacial. Auditoría técnica experta en Dexvoi.",
+    keywords: ["SEO Local","Google Business Profile","Arquitectura Web","Geo-Relevancia"],
+    targetServiceUrl: '/auditoria-seguridad',
+    targetServiceLabel: 'Solicitar Diagnóstico Especializado',
+    content: "## Introducción: El paradigma de la proximidad digital\n\nEn el sector premium, la visibilidad no es una cuestión de volumen, sino de precisión quirúrgica. Como consultores en Dexvoi, entendemos que el SEO local ha trascendido la simple optimización de una ficha de Google Business Profile. Hoy, la dominancia en el mercado local exige una arquitectura de proximidad que integre señales semánticas, datos estructurados avanzados y una infraestructura web impecable.\n\n## La arquitectura de la autoridad geo-espacial\n\nPara escalar posiciones en el Local Pack, no basta con estar presente; hay que ser relevante. La autoridad geo-espacial se construye mediante la interconexión de entidades que Google reconoce como nodos de confianza en una ubicación específica.\n\n### Implementación de Schema.org a nivel de nodo\n\nLa implementación técnica debe ir más allá del marcado `LocalBusiness` estándar. Utilizar `GeoCoordinates`, `AreaServed` y `SameAs` de forma jerárquica permite a los motores de búsqueda vincular tu infraestructura digital con puntos de interés físico reales. En Dexvoi, desplegamos markups JSON-LD dinámicos que inyectan contexto geográfico directamente en el DOM.\n\n## Tabla comparativa: Estrategias de visibilidad local\n\n| Estrategia | Impacto en Ranking | Complejidad Técnica | ROI Esperado |\n| :--- | :--- | :--- | :--- |\n| Optimización GBP básica | Bajo | Baja | Mínimo |\n| Arquitectura de nodos geo-semánticos | Muy Alto | Alta | Máximo |\n| Linkbuilding local genérico | Medio | Media | Moderado |\n| Automatización de reseñas verificadas | Alto | Media | Alto |\n\n## Checklist de optimización para infraestructuras premium\n\nPara asegurar una ventaja competitiva, cada activo debe cumplir con los siguientes puntos críticos:\n\n* **Consistencia NAP+W:** Auditoría exhaustiva de Nombre, Dirección, Teléfono y Website en todo el ecosistema de citaciones.\n* **Core Web Vitals para móviles:** El 90% del tráfico local proviene de dispositivos móviles; la latencia es el enemigo de la conversión.\n* **Contenido hiper-localizado:** Creación de landing pages con entidades geográficas que mencionen hitos y servicios específicos de la zona.\n* **Gestión de entidades:** Alineación de la marca con el Knowledge Graph de Google a través de perfiles verificados y datos estructurados federados.\n\n## El factor E-E-A-T en la geolocalización\n\nLa experiencia, pericia, autoridad y confiabilidad (E-E-A-T) son los pilares que Google utiliza para validar que tu negocio es, efectivamente, la mejor opción en el área. Esto se logra mediante una estrategia de reputación digital que integra la voz del cliente con la autoridad técnica del dominio.\n\n## Conclusión y llamada a la acción\n\nLa visibilidad local no es un destino, sino un proceso de optimización continua. En un entorno donde cada millisegundo y cada dato estructurado cuentan, delegar tu estrategia en expertos es la única forma de asegurar el liderazgo.\n\n**¿Tu clínica o restaurante está perdiendo visibilidad frente a la competencia?** Solicita hoy una [auditoría técnica gratuita de Dexvoi](https://dexvoi.com/auditoria) y descubre cómo nuestra arquitectura de proximidad puede transformar tu presencia digital."
+  },
+  {
     id: 'post-auto-1798666997275',
     slug: 'seo-local-alta-precision-escalabilidad-eeat-2026',
     title: "SEO Local de Alta Precisión: Escalabilidad y E-E-A-T en 2026",
